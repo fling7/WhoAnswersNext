@@ -1,0 +1,214 @@
+{
+  "capability": "Answer Room Grounded Question",
+  "runtimeBinding": {
+    "runtimeAction": {
+      "locator": {
+        "kind": "endpoint",
+        "value": "POST /chat"
+      }
+    }
+  },
+  "agents": {
+    "welcome_host": {
+      "displayName": "Welcome Host",
+      "groundedAsset": [
+        "compact_welcome_counter"
+      ],
+      "groundedObjectGroup": [
+        "furniture"
+      ],
+      "responsibleZone": [
+        "welcome_zone"
+      ],
+      "handoffTarget": [
+        "cheese_expert",
+        "heritage_educator",
+        "tactile_guide",
+        "lounge_host"
+      ]
+    },
+    "cheese_expert": {
+      "displayName": "Cheese Expert",
+      "groundedAsset": [
+        "hand_cheese_press",
+        "cheese_kettle",
+        "oak_cheese_counter"
+      ],
+      "groundedObjectGroup": [
+        "craft",
+        "furniture"
+      ],
+      "responsibleZone": [
+        "cheese_production_zone"
+      ],
+      "handoffTarget": [
+        "tactile_guide",
+        "heritage_educator",
+        "welcome_host",
+        "lounge_host"
+      ]
+    },
+    "tactile_guide": {
+      "displayName": "Tactile Exploration Guide",
+      "groundedAsset": [
+        "tactile_exploration_table"
+      ],
+      "groundedObjectGroup": [
+        "furniture"
+      ],
+      "responsibleZone": [
+        "tactile_exploration_zone"
+      ],
+      "handoffTarget": [
+        "cheese_expert",
+        "welcome_host",
+        "heritage_educator",
+        "lounge_host"
+      ]
+    },
+    "heritage_educator": {
+      "displayName": "Heritage Educator",
+      "groundedAsset": [
+        "calm_dairy_cow_model",
+        "vintage_milk_truck"
+      ],
+      "groundedObjectGroup": [
+        "animal",
+        "vehicle"
+      ],
+      "responsibleZone": [
+        "dairy_farming_exhibit_zone"
+      ],
+      "handoffTarget": [
+        "welcome_host",
+        "cheese_expert",
+        "tactile_guide",
+        "lounge_host"
+      ]
+    },
+    "lounge_host": {
+      "displayName": "Lounge Host",
+      "groundedAsset": [
+        "round_rug",
+        "plant_right",
+        "plant_left"
+      ],
+      "groundedObjectGroup": [
+        "lounge",
+        "greenery"
+      ],
+      "responsibleZone": [
+        "lounge_zone",
+        "greenery_zone"
+      ],
+      "handoffTarget": [
+        "welcome_host",
+        "cheese_expert",
+        "tactile_guide",
+        "heritage_educator"
+      ]
+    }
+  },
+  "capabilityUses": [
+    {
+      "provider": "welcome_host",
+      "targets": {}
+    },
+    {
+      "provider": "cheese_expert",
+      "targets": {}
+    },
+    {
+      "provider": "tactile_guide",
+      "targets": {}
+    },
+    {
+      "provider": "heritage_educator",
+      "targets": {}
+    },
+    {
+      "provider": "lounge_host",
+      "targets": {}
+    },
+    {
+      "provider": "cheese_expert",
+      "targets": {
+        "object": "oak_cheese_counter",
+        "group": "furniture",
+        "region": "cheese_production_zone"
+      }
+    },
+    {
+      "provider": "tactile_guide",
+      "targets": {
+        "object": "tactile_exploration_table",
+        "group": "furniture",
+        "region": "tactile_exploration_zone"
+      }
+    },
+    {
+      "provider": "cheese_expert",
+      "targets": {
+        "object": "hand_cheese_press",
+        "group": "craft",
+        "region": "cheese_production_zone"
+      }
+    },
+    {
+      "provider": "cheese_expert",
+      "targets": {
+        "object": "cheese_kettle",
+        "group": "craft",
+        "region": "cheese_production_zone"
+      }
+    },
+    {
+      "provider": "heritage_educator",
+      "targets": {
+        "object": "vintage_milk_truck",
+        "group": "vehicle",
+        "region": "dairy_farming_exhibit_zone"
+      }
+    },
+    {
+      "provider": "heritage_educator",
+      "targets": {
+        "object": "calm_dairy_cow_model",
+        "group": "animal",
+        "region": "dairy_farming_exhibit_zone"
+      }
+    },
+    {
+      "provider": "welcome_host",
+      "targets": {
+        "object": "compact_welcome_counter",
+        "group": "furniture",
+        "region": "welcome_zone"
+      }
+    },
+    {
+      "provider": "lounge_host",
+      "targets": {
+        "object": "plant_left",
+        "group": "greenery",
+        "region": "greenery_zone"
+      }
+    },
+    {
+      "provider": "lounge_host",
+      "targets": {
+        "object": "plant_right",
+        "group": "greenery",
+        "region": "lounge_zone"
+      }
+    },
+    {
+      "provider": "lounge_host",
+      "targets": {
+        "object": "round_rug",
+        "group": "lounge",
+        "region": "lounge_zone"
+      }
+    }
+  ]
+}

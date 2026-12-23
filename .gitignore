@@ -1,0 +1,22 @@
+# Local analysis and Python environments
+/build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep private inputs and local settings out of version control
+.env
+.env.*
+/private/
+/raw/
+*responses*.json
+*antworten*.json
+*export*.json
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

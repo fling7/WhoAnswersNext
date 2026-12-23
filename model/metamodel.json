@@ -1,0 +1,151 @@
+{
+  "classes": {
+    "Identifiable": {
+      "name": "Identifiable",
+      "abstract": true,
+      "attributes": []
+    },
+    "ScenarioStep": {
+      "name": "ScenarioStep",
+      "abstract": false,
+      "attributes": []
+    },
+    "Entity": {
+      "name": "Entity",
+      "abstract": false,
+      "attributes": [
+        {
+          "name": "sourceId",
+          "type": "String",
+          "multiplicity": "0..1"
+        }
+      ]
+    },
+    "Agent": {
+      "name": "Agent",
+      "abstract": false,
+      "attributes": [
+        {
+          "name": "displayName",
+          "type": "String",
+          "multiplicity": "0..1"
+        }
+      ]
+    },
+    "Capability": {
+      "name": "Capability",
+      "abstract": false,
+      "attributes": []
+    },
+    "CapabilityUse": {
+      "name": "CapabilityUse",
+      "abstract": false,
+      "attributes": []
+    },
+    "RuntimeBinding": {
+      "name": "RuntimeBinding",
+      "abstract": false,
+      "attributes": [
+        {
+          "name": "targetPlatform",
+          "type": "String",
+          "multiplicity": "1"
+        }
+      ]
+    },
+    "RuntimeAction": {
+      "name": "RuntimeAction",
+      "abstract": false,
+      "attributes": []
+    },
+    "RuntimeActionLocator": {
+      "name": "RuntimeActionLocator",
+      "abstract": false,
+      "attributes": [
+        {
+          "name": "kind",
+          "type": "RuntimeLocatorKind",
+          "multiplicity": "1"
+        },
+        {
+          "name": "value",
+          "type": "String",
+          "multiplicity": "1"
+        }
+      ]
+    }
+  },
+  "associations": [
+    {
+      "id": "ScenarioStep_capabilityUse",
+      "source": "ScenarioStep",
+      "target": "CapabilityUse",
+      "target_role": "capabilityUse",
+      "target_multiplicity": "*",
+      "composition": true,
+      "ordered": true
+    },
+    {
+      "id": "CapabilityUse_type",
+      "source": "CapabilityUse",
+      "target": "Capability",
+      "target_role": "type",
+      "target_multiplicity": "1",
+      "composition": false,
+      "ordered": false
+    },
+    {
+      "id": "CapabilityUse_provider",
+      "source": "CapabilityUse",
+      "target": "Entity",
+      "target_role": "provider",
+      "target_multiplicity": "0..1",
+      "composition": false,
+      "ordered": false
+    },
+    {
+      "id": "CapabilityUse_target",
+      "source": "CapabilityUse",
+      "target": "Identifiable",
+      "target_role": "target",
+      "target_multiplicity": "*",
+      "composition": false,
+      "ordered": false
+    },
+    {
+      "id": "RuntimeBinding_capability",
+      "source": "RuntimeBinding",
+      "target": "Capability",
+      "target_role": "capability",
+      "target_multiplicity": "1",
+      "composition": false,
+      "ordered": false
+    },
+    {
+      "id": "RuntimeBinding_runtimeAction",
+      "source": "RuntimeBinding",
+      "target": "RuntimeAction",
+      "target_role": "runtimeAction",
+      "target_multiplicity": "1..*",
+      "composition": true,
+      "ordered": true
+    },
+    {
+      "id": "RuntimeAction_locator",
+      "source": "RuntimeAction",
+      "target": "RuntimeActionLocator",
+      "target_role": "locator",
+      "target_multiplicity": "1",
+      "composition": true,
+      "ordered": false
+    }
+  ],
+  "generalizations": [
+    {
+      "subclass": "Agent",
+      "superclass": "Entity"
+    }
+  ],
+  "executable_provider_multiplicity": "1",
+  "note": "Selected FunctionalMLDS concepts for the answering operation. Entity inherits Identifiable through omitted EAST-ADL base classes."
+}

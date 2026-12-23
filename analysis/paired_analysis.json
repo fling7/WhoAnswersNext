@@ -1,0 +1,213 @@
+{
+  "n": 65,
+  "method": "Exploratory paired description; Wilson 95% intervals for observed proportions.",
+  "paired_with_multi_agent_value": {
+    "Ease": {
+      "L1V0": 27,
+      "L0V0": 8,
+      "L0V1": 10,
+      "L1V1": 20
+    },
+    "Responsibility": {
+      "L0V0": 15,
+      "L1V0": 20,
+      "L1V1": 22,
+      "L0V1": 8
+    },
+    "Guidance": {
+      "L1V0": 29,
+      "L1V1": 26,
+      "L0V0": 6,
+      "L0V1": 4
+    }
+  },
+  "ease_by_value_1_to_5": [
+    [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      4,
+      0
+    ],
+    [
+      0,
+      3,
+      3,
+      3,
+      1
+    ],
+    [
+      1,
+      5,
+      8,
+      6,
+      6
+    ],
+    [
+      0,
+      5,
+      8,
+      7,
+      1
+    ]
+  ],
+  "ordinal_associations": {
+    "Ease": {
+      "spearman": -0.13046752798620956,
+      "paired_bootstrap95": [
+        -0.3493432002996808,
+        0.10170265342971642
+      ],
+      "expected_independent_both_localonly_valueonly_neither": [
+        21.692307692307693,
+        25.307692307692307,
+        8.307692307692308,
+        9.692307692307692
+      ]
+    },
+    "Responsibility": {
+      "spearman": 0.25955572642967606,
+      "paired_bootstrap95": [
+        -0.005728258184930825,
+        0.502391804277956
+      ],
+      "expected_independent_both_localonly_valueonly_neither": [
+        19.384615384615383,
+        22.615384615384617,
+        10.615384615384615,
+        12.384615384615385
+      ]
+    },
+    "Guidance": {
+      "spearman": 0.30618161660109894,
+      "paired_bootstrap95": [
+        0.04076608961894895,
+        0.5482564843770324
+      ],
+      "expected_independent_both_localonly_valueonly_neither": [
+        25.384615384615383,
+        29.615384615384617,
+        4.615384615384615,
+        5.384615384615385
+      ]
+    }
+  },
+  "bootstrap": {
+    "resamples": 20000,
+    "seed": 20261029,
+    "method": "Paired participant resampling; average ranks for ties recomputed in each sample; percentile interval."
+  },
+  "ease_value_category_comparison": {
+    "higher": 37,
+    "equal": 11,
+    "lower": 17,
+    "within_one_category": 39
+  },
+  "device_reports": {
+    "desktop_laptop": {
+      "n": 45,
+      "reports": {
+        "yes": 38,
+        "unsure": 5,
+        "no": 2
+      },
+      "yes_percent": 84.44444444444444,
+      "wilson95_pct": [
+        71.21609112760375,
+        92.25457651524174
+      ]
+    },
+    "tablet_smartphone": {
+      "n": 20,
+      "reports": {
+        "yes": 11,
+        "unsure": 3,
+        "no": 6
+      },
+      "yes_percent": 55.0,
+      "wilson95_pct": [
+        34.20853424503424,
+        74.18021417443758
+      ]
+    }
+  },
+  "intervals": {
+    "transfer_report": {
+      "k": 49,
+      "n": 65,
+      "wilson95_pct": [
+        63.69421680412217,
+        84.24201314410202
+      ]
+    },
+    "transfer_understood_if_reported": {
+      "k": 40,
+      "n": 49,
+      "wilson95_pct": [
+        68.64239739710013,
+        90.02365893792968
+      ]
+    },
+    "speaker_clear_if_reported": {
+      "k": 45,
+      "n": 49,
+      "wilson95_pct": [
+        80.8108724034287,
+        96.77971823322362
+      ]
+    },
+    "easy": {
+      "k": 47,
+      "n": 65,
+      "wilson95_pct": [
+        60.419361646118034,
+        81.70641618716989
+      ]
+    },
+    "helpful": {
+      "k": 30,
+      "n": 65,
+      "wilson95_pct": [
+        34.590334122804215,
+        58.14660073352547
+      ]
+    },
+    "easy_without_positive_helpfulness": {
+      "k": 27,
+      "n": 65,
+      "wilson95_pct": [
+        30.360241557422636,
+        53.661015126502654
+      ]
+    }
+  },
+  "device_difference": {
+    "direction": "desktop/laptop minus tablet/smartphone",
+    "difference_percentage_points": 29.444444444444443,
+    "newcombe95_percentage_points": [
+      6.1448747648888435,
+      51.654424435502754
+    ],
+    "method": "Post-hoc contrast; independent-proportions Newcombe interval from Wilson bounds without continuity correction; no causal interpretation."
+  },
+  "comments": {
+    "n": 10,
+    "respondent_transfer_reports": {
+      "yes": 10
+    },
+    "category_counts": {
+      "instruction_exposure": 1,
+      "role_scope": 5,
+      "interaction_control": 4,
+      "response_presentation": 3
+    },
+    "method": "Non-exclusive categories assigned with AI assistance. Each comment can count towards several categories."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "note": "Original German questions and English translations. The identifiers also appear in the analysis files. Items are grouped by response format.",
+  "items": [
+    {
+      "id": "profile_age_group",
+      "de": "Welcher Altersgruppe gehören Sie an?",
+      "en": "Which age group do you belong to?"
+    },
+    {
+      "id": "profile_activity_field",
+      "de": "Welchem Tätigkeits- oder Studienbereich ordnen Sie sich am ehesten zu?",
+      "en": "Which field best describes your studies or professional activity?"
+    },
+    {
+      "id": "profile_ai_frequency",
+      "de": "Wie häufig nutzen Sie dialogfähige KI-Systeme wie ChatGPT, Copilot, Gemini oder vergleichbare Anwendungen?",
+      "en": "How often do you use conversational AI systems such as ChatGPT, Copilot, Gemini, or comparable applications?"
+    },
+    {
+      "id": "q1_device",
+      "de": "Mit welchem Gerät nutzen Sie den virtuellen Messestand?",
+      "en": "Which device are you using to access the virtual exhibition stand?",
+      "scale": "q1_device"
+    },
+    {
+      "id": "q2_experience",
+      "de": "Wie vertraut sind Sie mit dreidimensionalen Anwendungen, Videospielen oder Virtual Reality?",
+      "en": "How familiar are you with three-dimensional applications, video games, or virtual reality?",
+      "scale": "q2_experience"
+    },
+    {
+      "id": "q3_object_selection_clarity",
+      "de": "Es war für mich klar erkennbar, welches Objekt ich ausgewählt hatte.",
+      "en": "It was clearly recognisable to me which object I had selected.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q4_object_answer_fit",
+      "de": "Die Antwort des Agenten bezog sich nachvollziehbar auf das ausgewählte Objekt und auf meine Frage.",
+      "en": "The agent's answer related understandably to the selected object and to my question.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q6_handoff_understandability",
+      "de": "Die Weiterleitung an einen anderen Agenten war für mich verständlich.",
+      "en": "The transfer to another agent was understandable to me.",
+      "scale": "agreement",
+      "additional_option": {
+        "not_experienced": "No transfer experienced"
+      }
+    },
+    {
+      "id": "q7_final_agent_clarity",
+      "de": "Nach der Weiterleitung war für mich klar, welcher Agent meine Frage beantwortete.",
+      "en": "After the transfer, it was clear to me which agent answered my question.",
+      "scale": "agreement",
+      "additional_option": {
+        "not_experienced": "No transfer experienced"
+      }
+    },
+    {
+      "id": "q8_object_selection_easy",
+      "de": "Die Objekte im virtuellen Raum ließen sich einfach auswählen.",
+      "en": "The objects in the virtual environment were easy to select.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q8_answer_fit",
+      "de": "Die Antworten passten zu den jeweils ausgewählten Objekten und meinen Fragen.",
+      "en": "The answers fitted the respective selected objects and my questions.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q8_agent_responsibility",
+      "de": "Es war für mich nachvollziehbar, welcher Agent für eine Frage zuständig war.",
+      "en": "It was understandable to me which agent was responsible for a question.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q8_predictability",
+      "de": "Das Verhalten der verschiedenen Agenten war für mich vorhersehbar.",
+      "en": "The behaviour of the different agents was predictable to me.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q8_guidance_helpful",
+      "de": "Die Hinweise des Systems zur Objektauswahl und zu Weiterleitungen halfen mir bei der Orientierung.",
+      "en": "The system's guidance on object selection and transfers helped me find my way.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q8_overall_ease",
+      "de": "Die Interaktion mit den virtuellen Agenten war insgesamt einfach.",
+      "en": "Interaction with the virtual agents was easy overall.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q9_error_explanation",
+      "de": "Wenn eine Frage nicht beantwortet oder eine Aktion nicht ausgeführt werden konnte, erklärte das System den Grund verständlich.",
+      "en": "When a question could not be answered or an action could not be carried out, the system explained the reason understandably.",
+      "scale": "agreement",
+      "additional_option": {
+        "not_experienced": "No such situation experienced"
+      }
+    },
+    {
+      "id": "q13_multi_agent_help",
+      "de": "Die Aufteilung auf mehrere Agenten mit unterschiedlichen Aufgaben half mir, die passenden Informationen zu erhalten.",
+      "en": "The division among several agents with different tasks helped me obtain the appropriate information.",
+      "scale": "agreement"
+    },
+    {
+      "id": "q5_handoff_observed",
+      "de": "Wurde Ihre Frage an einen anderen Agenten weitergeleitet?",
+      "en": "Was your question transferred to another agent?",
+      "scale": "q5_handoff_observed"
+    },
+    {
+      "id": "q10_agent_selection_model",
+      "de": "Welche Aussage beschreibt Ihrer Einschätzung nach am besten, wie das System bestimmt, welcher Agent eine Frage beantwortet?",
+      "en": "In your opinion, which statement best describes how the system determines which agent answers a question?",
+      "scale": "q10_agent_selection_model"
+    },
+    {
+      "id": "q11_overall_score",
+      "de": "Wie gut funktionierte die Interaktion mit den Objekten und Agenten insgesamt?",
+      "en": "How well did interaction with the objects and agents work overall?",
+      "scale": "q11_overall_score"
+    },
+    {
+      "id": "q14_best_use_case",
+      "de": "Für welchen Anwendungsbereich wäre eine solche virtuelle Umgebung aus Ihrer Sicht am sinnvollsten?",
+      "en": "In your view, for which application area would such a virtual environment be most useful?",
+      "scale": "q14_best_use_case",
+      "multiple_choice": true
+    },
+    {
+      "id": "q12_improvement",
+      "de": "Was sollte an der Interaktion am dringendsten verbessert werden?",
+      "en": "What should be improved most urgently in the interaction?",
+      "scale": "q12_improvement"
+    }
+  ],
+  "scales": {
+    "agreement": {
+      "1": "Strongly disagree",
+      "2": "Somewhat disagree",
+      "3": "Mixed",
+      "4": "Somewhat agree",
+      "5": "Fully agree"
+    },
+    "q1_device": [
+      "desktop_laptop",
+      "vr_headset",
+      "tablet_smartphone",
+      "other"
+    ],
+    "q2_experience": {
+      "1": "Not at all familiar",
+      "2": "Slightly familiar",
+      "3": "Moderately familiar",
+      "4": "Very familiar"
+    },
+    "q5_handoff_observed": {
+      "yes": "Yes",
+      "no": "No",
+      "unsure": "I am not sure"
+    },
+    "q10_agent_selection_model": {
+      "object_and_topic": "The selected object and the topic of the question determine which agent is responsible.",
+      "nearest_agent": "The agent spatially closest to the user answers the question.",
+      "first_contacted": "The agent addressed first always answers the question.",
+      "random": "The answering agent is selected randomly.",
+      "unclear": "I could not recognise how the responsible agent was selected."
+    },
+    "q11_overall_score": {
+      "minimum": 0,
+      "maximum": 10,
+      "anchors": [
+        "Not good at all",
+        "Excellent"
+      ]
+    },
+    "q12_improvement": "Optional free text",
+    "q14_best_use_case": [
+      "trade_fair",
+      "product_information",
+      "museum",
+      "learning",
+      "recruiting",
+      "customer_service",
+      "none",
+      "other_use_case"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "evidence_type": "Questionnaire responses describe visitor experiences. Individual responses were not linked to system events.",
+  "exploration": {
+    "all_roles_available": true,
+    "free_exploration": true,
+    "free_question_entry": true,
+    "example_questions_were_suggestions": true,
+    "questionnaire_stage_order": "fixed",
+    "individual_exploration_paths_recorded": false,
+    "individual_prompt_choices_recorded": false,
+    "agent_pair_per_report_recorded": false
+  },
+  "transfer_feedback": {
+    "message_location": "At the initiating agent",
+    "destination_and_reason_display": "Destination name and, when returned, a reason.",
+    "floor_visualisation": "Located the destination agent",
+    "display_duration_seconds": null
+  },
+  "configuration": {
+    "language_model": "GPT-4.1",
+    "temperature": 0.3,
+    "maximum_transfers_per_request": 1
+  },
+  "layout": {
+    "rules": {
+      "above_900_css_px": "Two adjacent columns, 3D experience and questionnaire",
+      "at_most_900_css_px": "Stacked layout; experience panel height min(62vh,580px), minimum 410px",
+      "at_most_620_css_px": "Experience panel height 54vh, minimum 360px"
+    },
+    "participant_viewport_recorded": false,
+    "interpretation": "Source inspection establishes layout rules, not individual visibility or causal device effects."
+  },
+  "activities": [
+    {
+      "task": "Select an exhibit and ask the product specialist about it.",
+      "de": "Was erfahre ich an diesem Ausstellungsobjekt über die hier präsentierten Käseprodukte?",
+      "en": "What can I learn at this exhibit about the cheese products presented here?"
+    },
+    {
+      "task": "Ask reception about the products. Selecting an exhibit is optional.",
+      "de": "Welche Käseprodukte kann ich hier probieren, und wer kann mir mehr darüber erklären?",
+      "en": "Which cheese products can I try here, and who can tell me more about them?"
+    }
+  ],
+  "recruitment": "Internal email to members of a university across faculties. Participation was voluntary.",
+  "stages": [
+    "Background",
+    "Object activity",
+    "Transfer activity",
+    "Overall evaluation"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "method": "Each optional comment could receive more than one code. Counts describe combinations of codes. No text or respondent identifiers are included.",
+  "definitions": {
+    "role_scope": "Role names and boundaries between specialists",
+    "interaction_control": "Object selection, navigation and controls",
+    "response_presentation": "Response display and speech",
+    "instruction_exposure": "Reported visibility of internal instructions"
+  },
+  "combinations": [
+    {
+      "codes": [
+        "instruction_exposure",
+        "role_scope"
+      ],
+      "count": 1
+    },
+    {
+      "codes": [
+        "interaction_control"
+      ],
+      "count": 2
+    },
+    {
+      "codes": [
+        "interaction_control",
+        "response_presentation"
+      ],
+      "count": 1
+    },
+    {
+      "codes": [
+        "interaction_control",
+        "role_scope"
+      ],
+      "count": 1
+    },
+    {
+      "codes": [
+        "response_presentation"
+      ],
+      "count": 2
+    },
+    {
+      "codes": [
+        "role_scope"
+      ],
+      "count": 3
+    }
+  ]
+}
